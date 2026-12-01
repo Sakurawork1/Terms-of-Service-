@@ -1,1 +1,396 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090f">
+
+<title>BloxyBridge — Privacy Policy</title>
+
+<meta name="description" content="Read the BloxyBridge Privacy & Data Policy. Learn how we collect, use and protect your data.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #09090f;
+    --card: #11111b;
+    --border: rgba(255,255,255,0.07);
+    --purple: #9875ff;
+    --text: #f5f3ff;
+    --muted: #9996aa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: rgba(125, 75, 255, 0.12);
+    filter: blur(150px);
+    top: -300px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+nav {
+    height: 80px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.nav-label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px 65px;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border: 1px solid rgba(152,117,255,0.25);
+    background: rgba(152,117,255,0.08);
+    color: #bca7ff;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2.5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #a98aff, #6e9dff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 550px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.updated {
+    margin-top: 25px;
+    color: #777487;
+    font-size: 12px;
+}
+
+.container {
+    max-width: 850px;
+    padding: 0 22px;
+    margin: 0 auto 100px;
+}
+
+.intro-card {
+    background: linear-gradient(135deg, rgba(152,117,255,0.12), rgba(17,17,27,0.8));
+    border: 1px solid rgba(152,117,255,0.2);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.intro-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.intro-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.policy-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 16px;
+    transition: border-color .25s, transform .25s;
+    animation: fadeUp .7s ease both;
+}
+
+.policy-card:hover {
+    border-color: rgba(152,117,255,0.4);
+    transform: translateY(-2px);
+}
+
+.policy-card h2 {
+    font-size: 17px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.number {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(152,117,255,0.12);
+    color: #b99fff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.policy-card p {
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.policy-card p:last-child {
+    margin-bottom: 0;
+}
+
+.policy-card strong {
+    color: #e7e2f5;
+    font-weight: 600;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 35px 20px;
+    text-align: center;
+}
+
+footer .brand {
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+footer .brand span {
+    color: var(--purple);
+}
+
+footer p {
+    color: #777487;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 0 20px;
+        height: 70px;
+    }
+
+    .hero {
+        padding: 75px 20px 45px;
+    }
+
+    .policy-card {
+        padding: 22px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Bloxy<span>Bridge</span></div>
+    <div class="nav-label">Legal & Privacy</div>
+</nav>
+
+<header class="hero">
+
+    <div class="badge">
+        <span>✦</span> PRIVACY & SECURITY
+    </div>
+
+    <h1>Privacy <span>Policy.</span></h1>
+
+    <p>
+        Your privacy matters to us. Learn how BloxyBridge
+        collects, uses, stores, and protects your information.
+    </p>
+
+    <div class="updated">
+        Last Updated: December 2026
+    </div>
+
+</header>
+
+<main class="container">
+
+    <div class="intro-card">
+        <h3>📜 BloxyBridge Privacy & Data Policy</h3>
+        <p>
+            At BloxyBridge, we value your privacy and security.
+            This policy outlines how we collect, use, and protect
+            your data when using our Automated Multi-Chain Trading
+            Tickets bot.
+        </p>
+    </div>
+
+    <section class="policy-card">
+        <h2><span class="number">01</span> Data Collection</h2>
+
+        <p>We collect minimal data necessary to facilitate trades:</p>
+
+        <p><strong>Discord User ID & Username:</strong>
+        Used to identify participants in tickets and manage permissions.</p>
+
+        <p><strong>Ticket Content:</strong>
+        Messages sent within private ticket channels are stored temporarily
+        to resolve disputes and verify trade terms.</p>
+
+        <p><strong>Trade Details:</strong>
+        Deal amounts, cryptocurrency selections, and agreed-upon terms
+        are logged within the ticket for record-keeping.</p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">02</span> Data Usage</h2>
+
+        <p>Your data is used solely for:</p>
+
+        <p>• Managing private trading tickets.</p>
+        <p>• Verifying trade agreements between buyers and sellers.</p>
+        <p>• Resolving disputes via staff intervention.</p>
+        <p>• Enforcing the blacklist system for repeat offenders.</p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">03</span> Data Sharing</h2>
+
+        <p>We do not sell your personal data. Information is only shared with:</p>
+
+        <p><strong>Staff Members:</strong>
+        To assist in dispute resolution.</p>
+
+        <p><strong>Trading Partners:</strong>
+        Within the context of a specific ticket
+        (e.g., sharing your User ID with the other party).</p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">04</span> Data Retention</h2>
+
+        <p><strong>Active Tickets:</strong>
+        Data is retained while the ticket is open.</p>
+
+        <p><strong>Closed Tickets:</strong>
+        Once a ticket is closed, data may be archived for up to
+        30 days for dispute resolution purposes, after which it is deleted.</p>
+
+        <p><strong>Blacklist:</strong>
+        Blacklisted User IDs are retained indefinitely to prevent
+        rule violations.</p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">05</span> Security</h2>
+
+        <p>
+            We use secure servers and encrypted connections to protect
+            user data. While no system is 100% foolproof, we implement
+            industry-standard security measures to safeguard your information.
+        </p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">06</span> Changes to Policy</h2>
+
+        <p>
+            We may update this policy periodically. Significant changes
+            will be announced in our main server. Continued use of the
+            bot constitutes acceptance of the updated policy.
+        </p>
+    </section>
+
+    <section class="policy-card">
+        <h2><span class="number">07</span> Contact</h2>
+
+        <p>
+            For privacy-related inquiries, please contact our support
+            team via the bot or in the #support channel.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <div class="brand">Bloxy<span>Bridge</span></div>
+    <p>
+        © 2026 BloxyBridge. All rights reserved.<br>
+        Privacy & Data Policy
+    </p>
+</footer>
+
+</body>
+</html>
